@@ -23,4 +23,4 @@ Only capture your own image or images with explicit consent. The script uses s f
 
 ## Project status
 
-Experimental demo, not a security or identity verification system. The current code can fail before a face is detected because the preview variable may not be initialized.
+Experimental demo, not a security or identity verification system. If no face is detected, the window continues displaying the current webcam frame.
